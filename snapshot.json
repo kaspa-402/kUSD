@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:47:00Z",
+  "generatedAt": "2026-11-29T13:21:53Z",
   "network": "testnet-10",
   "stage": "Stage 2",
   "repo": "https://github.com/Kali123411/kUSD",
@@ -7,38 +7,38 @@
   "covenants": {
     "oracle": {
       "covid": "a9595462a506950b2985b053fc3a8653575e86d986f9730b1b85c60bbc89d6cc",
-      "txid": "e0a8a47dfa9771062d8ac5e8fde1f3b4ab41133db5e3bf8a011a631645450628",
+      "txid": "fa8ecd08967ef1998e155a016744a1347069fdec0d9a3fddc67e9138698a181a",
       "index": 0,
       "amount": 1000000000,
       "state": {
         "price": 256,
         "mint": 256,
         "liq": 256,
-        "epoch": 1579,
-        "last": 636205745,
+        "epoch": 1585,
+        "last": 636226982,
         "status": 0,
         "fee": 50,
         "miner_id": "8b58e79682ecdb34eda35edad8274ac144ac3fb04c17dbee830315ca9d9f0e4b",
         "bounded": 0,
         "receipts": 8,
         "earned": [
-          3805000000,
-          5055000000,
-          5115000000,
-          5115000000,
-          5110000000
+          3810000000,
+          5075000000,
+          5135000000,
+          5135000000,
+          5130000000
         ],
-        "last_paid": 636205745,
+        "last_paid": 636226982,
         "paid_total": 0,
         "pay_per_print": 5000000,
         "relayer_bonus": 12000000,
         "relayer_per_print": 2000000
       },
-      "address": "kaspatest:prnxlwx3zraqqff4j6rpxxlwj86estupnzxngdmzpkzvjr930dp862m9s4ucr"
+      "address": "kaspatest:pr4qdnu4jhefs450re7lmpqtvm8er9mluvd7nrh4k4h643hkmd3xctel9qqcp"
     },
     "miner": {
       "covid": "8b58e79682ecdb34eda35edad8274ac144ac3fb04c17dbee830315ca9d9f0e4b",
-      "txid": "e0a8a47dfa9771062d8ac5e8fde1f3b4ab41133db5e3bf8a011a631645450628",
+      "txid": "fa8ecd08967ef1998e155a016744a1347069fdec0d9a3fddc67e9138698a181a",
       "index": 1,
       "amount": 100000000,
       "state": {
@@ -134,7 +134,6 @@
   "operators": {
     "slots": 5,
     "lastRefreshSigners": [
-      0,
       1,
       2,
       3,
@@ -1614,9 +1613,9 @@
     {
       "family": "stage1",
       "step": "HEARTBEAT",
-      "txid": "e0a8a47dfa9771062d8ac5e8fde1f3b4ab41133db5e3bf8a011a631645450628",
-      "time": 1795956408,
-      "note": "2628 routine refreshes since 2026-11-18 16:15 UTC keep the feed from going stale. Latest: operators 0, 1, 2, 3 and 4 printed 256 / 256 / 256 / 256 / 256, median $0.0256. Miner bound off (participation: votes 0/0, anchor age -9223372036218570062); Stage 1 price."
+      "txid": "fa8ecd08967ef1998e155a016744a1347069fdec0d9a3fddc67e9138698a181a",
+      "time": 1795958512,
+      "note": "2634 routine refreshes since 2026-11-18 16:15 UTC keep the feed from going stale. Latest: operators 1, 2, 3 and 4 printed 256 / 256 / 257 / 257, median $0.0256. Miner bound off (participation: votes 0/0, anchor age -9223372036218548825); Stage 1 price."
     }
   ],
   "metering": [
